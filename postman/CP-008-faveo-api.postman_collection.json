@@ -1,0 +1,74 @@
+{
+  "info": {
+    "name": "Faveo Helpdesk API - CP-008",
+    "description": "CP-008 / RF-06: contrato REST de tickets. Ruta real verificada: GET /api/v1/helpdesk/tickets (el informe usaba /api/v1/tickets, que devuelve 404). El token JWT viaja como query param ?token=, no como header Bearer: con Bearer responde 401 'Token not provided'.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080/faveo/public"
+    },
+    {
+      "key": "auth_token",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "CP-008 GET /api/v1/tickets",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"1. Status code es 200 OK\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"2. Content-Type es application/json\", function () {",
+              "    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");",
+              "});",
+              "",
+              "pm.test(\"3. La respuesta contiene el arreglo data\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body).to.have.property(\"data\");",
+              "    pm.expect(body.data).to.be.an(\"array\");",
+              "});",
+              "",
+              "pm.test(\"4. El ticket tiene los campos obligatorios\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body.data.length, \"data esta vacio\").to.be.above(0);",
+              "    const ticket = body.data[0];",
+              "    [\"id\", \"subject\", \"status\", \"priority\", \"department\", \"created_at\"].forEach(function (field) {",
+              "        pm.expect(ticket, \"falta el campo \" + field).to.have.property(field);",
+              "    });",
+              "});",
+              "",
+              "pm.test(\"5. Tiempo de respuesta menor a 2000 ms\", function () {",
+              "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+              "});",
+              "",
+              "pm.test(\"6. La respuesta incluye paginacion (total y current_page)\", function () {",
+              "    const body = pm.response.json();",
+              "    pm.expect(body).to.have.property(\"total\");",
+              "    pm.expect(body).to.have.property(\"current_page\");",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/v1/helpdesk/tickets?token={{auth_token}}"
+      }
+    }
+  ]
+}

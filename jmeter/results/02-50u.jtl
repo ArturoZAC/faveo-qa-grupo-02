@@ -1,0 +1,201 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795749644415,168,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-1,text,true,,72304,134,2,2,http://localhost:8080/faveo/public/auth/login,165,0,13
+1795749644572,146,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-2,text,true,,72233,134,2,2,http://localhost:8080/faveo/public/auth/login,145,0,1
+1795749644596,160,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-1,text,true,,83214,672,2,2,http://localhost:8080/faveo/public/create-ticket,159,0,1
+1795749644723,170,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-2,text,true,,83262,668,3,3,http://localhost:8080/faveo/public/create-ticket,169,0,1
+1795749644760,158,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-1,text,true,,72385,134,3,3,http://localhost:8080/faveo/public/auth/login,156,0,1
+1795749644771,182,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-3,text,true,,72315,134,3,3,http://localhost:8080/faveo/public/auth/login,181,0,1
+1795749644920,198,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-1,text,true,,83198,672,4,4,http://localhost:8080/faveo/public/create-ticket,196,0,1
+1795749644971,176,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-4,text,true,,72254,134,3,3,http://localhost:8080/faveo/public/auth/login,174,0,1
+1795749644955,193,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-3,text,true,,83222,668,3,3,http://localhost:8080/faveo/public/create-ticket,191,0,1
+1795749645149,165,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-3,text,true,,72397,134,4,4,http://localhost:8080/faveo/public/auth/login,164,0,1
+1795749645149,179,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-4,text,true,,83232,668,4,4,http://localhost:8080/faveo/public/create-ticket,176,0,1
+1795749645172,171,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-5,text,true,,72384,134,4,4,http://localhost:8080/faveo/public/auth/login,170,0,1
+1795749645330,172,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-4,text,true,,72449,134,5,5,http://localhost:8080/faveo/public/auth/login,170,0,1
+1795749644895,611,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-2,text,true,,72461,134,5,5,http://localhost:8080/faveo/public/auth/login,608,0,1
+1795749645316,210,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-3,text,true,,83323,670,5,5,http://localhost:8080/faveo/public/create-ticket,208,0,1
+1795749645345,208,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-5,text,true,,83237,670,4,4,http://localhost:8080/faveo/public/create-ticket,206,0,1
+1795749645371,194,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-6,text,true,,72353,134,4,4,http://localhost:8080/faveo/public/auth/login,192,0,1
+1795749645570,181,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-7,text,true,,72424,134,5,5,http://localhost:8080/faveo/public/auth/login,179,0,1
+1795749645566,186,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-6,text,true,,83207,670,5,5,http://localhost:8080/faveo/public/create-ticket,183,0,1
+1795749645753,204,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-7,text,true,,83267,672,6,6,http://localhost:8080/faveo/public/create-ticket,203,0,1
+1795749645770,197,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-8,text,true,,72419,134,6,6,http://localhost:8080/faveo/public/auth/login,196,0,1
+1795749645971,200,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-9,text,true,,72419,134,8,8,http://localhost:8080/faveo/public/auth/login,198,0,1
+1795749645959,217,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-7,text,true,,72335,134,8,8,http://localhost:8080/faveo/public/auth/login,215,0,1
+1795749645969,225,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-8,text,true,,83305,670,8,8,http://localhost:8080/faveo/public/create-ticket,223,0,1
+1795749646178,224,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-7,text,true,,83217,672,9,9,http://localhost:8080/faveo/public/create-ticket,222,0,0
+1795749646171,236,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-10,text,true,,72387,134,8,8,http://localhost:8080/faveo/public/auth/login,233,0,2
+1795749646196,211,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-8,text,true,,72445,134,8,8,http://localhost:8080/faveo/public/auth/login,208,0,2
+1795749646173,252,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-9,text,true,,83256,670,8,8,http://localhost:8080/faveo/public/create-ticket,250,0,0
+1795749646370,216,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-11,text,true,,72353,134,9,9,http://localhost:8080/faveo/public/auth/login,214,0,1
+1795749646427,228,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-9,text,true,,72448,134,9,9,http://localhost:8080/faveo/public/auth/login,226,0,2
+1795749646408,258,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-8,text,true,,83372,674,9,9,http://localhost:8080/faveo/public/create-ticket,256,0,2
+1795749646408,261,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-10,text,true,,83381,666,8,8,http://localhost:8080/faveo/public/create-ticket,257,0,2
+1795749646570,214,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-12,text,true,,72421,134,9,9,http://localhost:8080/faveo/public/auth/login,212,0,2
+1795749646588,233,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-11,text,true,,83222,670,9,9,http://localhost:8080/faveo/public/create-ticket,230,0,1
+1795749645508,1352,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-2,text,true,,83265,674,9,9,http://localhost:8080/faveo/public/create-ticket,1350,0,1
+1795749645503,1391,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-4,text,true,,83332,672,8,8,http://localhost:8080/faveo/public/create-ticket,1389,0,2
+1795749646657,250,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-9,text,true,,83282,670,7,7,http://localhost:8080/faveo/public/create-ticket,248,0,1
+1795749646671,237,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-10,text,true,,72452,134,7,7,http://localhost:8080/faveo/public/auth/login,234,0,1
+1795749645555,1409,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-5,text,true,,72393,134,6,6,http://localhost:8080/faveo/public/auth/login,1407,0,1
+1795749646771,213,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-13,text,true,,72406,134,7,7,http://localhost:8080/faveo/public/auth/login,211,0,1
+1795749646786,228,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-12,text,true,,83223,666,7,7,http://localhost:8080/faveo/public/create-ticket,225,0,1
+1795749646823,230,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-11,text,true,,72449,134,7,7,http://localhost:8080/faveo/public/auth/login,229,0,1
+1795749646909,233,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-10,text,true,,83333,676,7,7,http://localhost:8080/faveo/public/create-ticket,230,0,1
+1795749645753,1396,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-6,text,true,,72318,134,6,6,http://localhost:8080/faveo/public/auth/login,1394,0,1
+1795749646969,202,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-14,text,true,,72417,134,7,7,http://localhost:8080/faveo/public/auth/login,200,0,1
+1795749646966,222,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-5,text,true,,83225,668,7,7,http://localhost:8080/faveo/public/create-ticket,220,0,1
+1795749646986,220,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-13,text,true,,83326,668,6,6,http://localhost:8080/faveo/public/create-ticket,218,0,1
+1795749647015,205,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-12,text,true,,72372,134,6,6,http://localhost:8080/faveo/public/auth/login,203,0,1
+1795749647055,218,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-11,text,true,,83258,680,6,6,http://localhost:8080/faveo/public/create-ticket,216,0,2
+1795749647170,195,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-15,text,true,,72372,134,5,5,http://localhost:8080/faveo/public/auth/login,193,0,2
+1795749647151,233,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-6,text,true,,83242,668,6,6,http://localhost:8080/faveo/public/create-ticket,230,0,1
+1795749647173,211,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-14,text,true,,83241,664,6,6,http://localhost:8080/faveo/public/create-ticket,208,0,1
+1795749647207,203,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-13,text,true,,72371,134,5,5,http://localhost:8080/faveo/public/auth/login,201,0,2
+1795749647222,222,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-12,text,true,,83235,670,5,5,http://localhost:8080/faveo/public/create-ticket,220,0,1
+1795749647386,183,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-14,text,true,,72347,134,4,4,http://localhost:8080/faveo/public/auth/login,180,0,1
+1795749647367,202,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-15,text,true,,83153,676,4,4,http://localhost:8080/faveo/public/create-ticket,199,0,1
+1795749647412,209,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-13,text,true,,83300,678,5,5,http://localhost:8080/faveo/public/create-ticket,208,0,0
+1795749647572,167,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-17,text,true,,72313,134,4,4,http://localhost:8080/faveo/public/auth/login,165,0,1
+1795749647571,183,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-15,text,true,,72317,134,4,4,http://localhost:8080/faveo/public/auth/login,181,0,1
+1795749647571,209,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-14,text,true,,83293,668,5,5,http://localhost:8080/faveo/public/create-ticket,207,0,1
+1795749647740,181,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-17,text,true,,83252,668,4,4,http://localhost:8080/faveo/public/create-ticket,179,0,1
+1795749647756,197,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-15,text,true,,83219,672,4,4,http://localhost:8080/faveo/public/create-ticket,194,0,1
+1795749647771,185,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-18,text,true,,72359,134,3,3,http://localhost:8080/faveo/public/auth/login,183,0,0
+1795749647922,194,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-17,text,true,,72338,134,4,4,http://localhost:8080/faveo/public/auth/login,192,0,1
+1795749647957,180,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-18,text,true,,83209,670,4,4,http://localhost:8080/faveo/public/create-ticket,178,0,1
+1795749647970,189,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-19,text,true,,72507,134,4,4,http://localhost:8080/faveo/public/auth/login,187,0,1
+1795749648139,167,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-18,text,true,,72314,134,5,5,http://localhost:8080/faveo/public/auth/login,165,0,1
+1795749648118,201,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-17,text,true,,83253,670,5,5,http://localhost:8080/faveo/public/create-ticket,198,0,0
+1795749648160,203,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-19,text,true,,83246,680,4,4,http://localhost:8080/faveo/public/create-ticket,201,0,1
+1795749648171,195,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-20,text,true,,72318,134,4,4,http://localhost:8080/faveo/public/auth/login,193,0,1
+1795749647370,1103,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-16,text,true,,72323,134,5,5,http://localhost:8080/faveo/public/auth/login,1101,0,1
+1795749648307,220,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-18,text,true,,83289,668,5,5,http://localhost:8080/faveo/public/create-ticket,218,0,2
+1795749648372,178,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-21,text,true,,72344,134,4,4,http://localhost:8080/faveo/public/auth/login,176,0,1
+1795749648364,193,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-19,text,true,,72415,134,4,4,http://localhost:8080/faveo/public/auth/login,191,0,2
+1795749648368,206,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-20,text,true,,83316,664,5,5,http://localhost:8080/faveo/public/create-ticket,205,0,0
+1795749648474,218,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-16,text,true,,83238,664,5,5,http://localhost:8080/faveo/public/create-ticket,216,0,2
+1795749648569,176,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-22,text,true,,72381,134,5,5,http://localhost:8080/faveo/public/auth/login,174,0,1
+1795749648559,213,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-19,text,true,,83247,666,6,6,http://localhost:8080/faveo/public/create-ticket,210,0,1
+1795749648551,221,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-21,text,true,,83376,668,6,6,http://localhost:8080/faveo/public/create-ticket,218,0,1
+1795749648576,204,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-20,text,true,,72252,134,5,5,http://localhost:8080/faveo/public/auth/login,202,0,0
+1795749648694,187,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-16,text,true,,72288,134,5,5,http://localhost:8080/faveo/public/auth/login,185,0,1
+1795749648773,181,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-21,text,true,,72386,134,5,5,http://localhost:8080/faveo/public/auth/login,179,0,1
+1795749648747,208,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-22,text,true,,83222,668,5,5,http://localhost:8080/faveo/public/create-ticket,205,0,1
+1795749648782,214,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-20,text,true,,83243,670,6,6,http://localhost:8080/faveo/public/create-ticket,212,0,0
+1795749648882,231,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-16,text,true,,83266,668,5,5,http://localhost:8080/faveo/public/create-ticket,230,0,1
+1795749648956,188,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-22,text,true,,72344,134,4,4,http://localhost:8080/faveo/public/auth/login,186,0,1
+1795749648956,203,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-21,text,true,,83183,666,4,4,http://localhost:8080/faveo/public/create-ticket,200,0,1
+1795749649145,173,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-22,text,true,,83301,668,4,4,http://localhost:8080/faveo/public/create-ticket,172,0,1
+1795749649170,178,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-25,text,true,,72252,134,3,3,http://localhost:8080/faveo/public/auth/login,177,0,1
+1795749649369,157,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-26,text,true,,72308,134,4,4,http://localhost:8080/faveo/public/auth/login,155,0,1
+1795749649349,182,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-25,text,true,,83223,666,4,4,http://localhost:8080/faveo/public/create-ticket,180,0,1
+1795749648770,841,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-23,text,true,,72282,134,5,5,http://localhost:8080/faveo/public/auth/login,840,0,2
+1795749649527,180,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-26,text,true,,83305,664,5,5,http://localhost:8080/faveo/public/create-ticket,179,0,1
+1795749649532,187,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-25,text,true,,72309,134,5,5,http://localhost:8080/faveo/public/auth/login,185,0,1
+1795749649570,204,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-27,text,true,,72389,134,6,6,http://localhost:8080/faveo/public/auth/login,202,0,1
+1795749648971,813,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-24,text,true,,72299,134,6,6,http://localhost:8080/faveo/public/auth/login,811,0,1
+1795749649613,223,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-23,text,true,,83310,668,6,6,http://localhost:8080/faveo/public/create-ticket,221,0,1
+1795749649709,204,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-26,text,true,,72302,134,6,6,http://localhost:8080/faveo/public/auth/login,202,0,1
+1795749649770,209,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-28,text,true,,72336,134,7,7,http://localhost:8080/faveo/public/auth/login,207,0,1
+1795749649775,208,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-27,text,true,,83267,666,7,7,http://localhost:8080/faveo/public/create-ticket,206,0,1
+1795749649785,209,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-24,text,true,,83328,666,7,7,http://localhost:8080/faveo/public/create-ticket,207,0,2
+1795749649837,225,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-23,text,true,,72365,134,7,7,http://localhost:8080/faveo/public/auth/login,223,0,2
+1795749649915,223,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-26,text,true,,83267,670,7,7,http://localhost:8080/faveo/public/create-ticket,221,0,0
+1795749649969,208,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-29,text,true,,72365,134,7,7,http://localhost:8080/faveo/public/auth/login,206,0,2
+1795749649985,205,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-27,text,true,,72433,134,7,7,http://localhost:8080/faveo/public/auth/login,202,0,1
+1795749649996,206,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-24,text,true,,72338,134,7,7,http://localhost:8080/faveo/public/auth/login,204,0,1
+1795749649981,228,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-28,text,true,,83296,668,7,7,http://localhost:8080/faveo/public/create-ticket,225,0,1
+1795749650063,239,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-23,text,true,,83251,670,7,7,http://localhost:8080/faveo/public/create-ticket,233,0,1
+1795749650170,201,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-30,text,true,,72426,134,7,7,http://localhost:8080/faveo/public/auth/login,199,0,1
+1795749650179,240,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-29,text,true,,83286,672,7,7,http://localhost:8080/faveo/public/create-ticket,237,0,1
+1795749650192,227,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-27,text,true,,83258,670,7,7,http://localhost:8080/faveo/public/create-ticket,224,0,1
+1795749650204,222,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-24,text,true,,83380,672,6,6,http://localhost:8080/faveo/public/create-ticket,219,0,1
+1795749650210,232,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-28,text,true,,72442,134,5,5,http://localhost:8080/faveo/public/auth/login,231,0,1
+1795749650372,189,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-31,text,true,,72470,134,5,5,http://localhost:8080/faveo/public/auth/login,186,0,1
+1795749650372,205,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-30,text,true,,83317,672,6,6,http://localhost:8080/faveo/public/create-ticket,203,0,1
+1795749650420,204,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-29,text,true,,72441,134,6,6,http://localhost:8080/faveo/public/auth/login,202,0,1
+1795749650444,212,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-28,text,true,,83173,666,6,6,http://localhost:8080/faveo/public/create-ticket,210,0,0
+1795749650562,202,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-31,text,true,,83229,668,5,5,http://localhost:8080/faveo/public/create-ticket,200,0,1
+1795749650569,211,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-32,text,true,,72457,134,6,6,http://localhost:8080/faveo/public/auth/login,209,0,1
+1795749650578,205,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-30,text,true,,72442,134,6,6,http://localhost:8080/faveo/public/auth/login,203,0,1
+1795749650626,195,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-29,text,true,,83278,678,6,6,http://localhost:8080/faveo/public/create-ticket,194,0,1
+1795749650765,183,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-31,text,true,,72373,134,5,5,http://localhost:8080/faveo/public/auth/login,180,0,1
+1795749650770,211,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-33,text,true,,72433,134,6,6,http://localhost:8080/faveo/public/auth/login,209,0,1
+1795749650784,207,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-30,text,true,,83215,668,6,6,http://localhost:8080/faveo/public/create-ticket,206,0,0
+1795749650782,222,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-32,text,true,,83321,668,5,5,http://localhost:8080/faveo/public/create-ticket,221,0,1
+1795749649720,1311,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-25,text,true,,83224,666,5,5,http://localhost:8080/faveo/public/create-ticket,1309,0,2
+1795749650970,182,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-34,text,true,,72387,134,4,4,http://localhost:8080/faveo/public/auth/login,180,0,1
+1795749650949,216,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-31,text,true,,83255,670,4,4,http://localhost:8080/faveo/public/create-ticket,213,0,1
+1795749650983,183,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-33,text,true,,83252,672,4,4,http://localhost:8080/faveo/public/create-ticket,181,0,1
+1795749651006,165,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-32,text,true,,72356,134,4,4,http://localhost:8080/faveo/public/auth/login,163,0,1
+1795749651153,179,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-34,text,true,,83249,672,4,4,http://localhost:8080/faveo/public/create-ticket,177,0,1
+1795749651170,163,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-35,text,true,,72349,134,4,4,http://localhost:8080/faveo/public/auth/login,161,0,2
+1795749651167,186,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-33,text,true,,72334,134,4,4,http://localhost:8080/faveo/public/auth/login,184,0,1
+1795749651334,187,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-34,text,true,,72361,134,5,5,http://localhost:8080/faveo/public/auth/login,186,0,1
+1795749651334,199,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-35,text,true,,83358,670,5,5,http://localhost:8080/faveo/public/create-ticket,197,0,1
+1795749651354,197,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-33,text,true,,83191,668,5,5,http://localhost:8080/faveo/public/create-ticket,195,0,0
+1795749651523,191,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-34,text,true,,83284,672,5,5,http://localhost:8080/faveo/public/create-ticket,189,0,1
+1795749651535,192,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-35,text,true,,72389,134,4,4,http://localhost:8080/faveo/public/auth/login,190,0,1
+1795749651570,187,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-37,text,true,,72397,134,4,4,http://localhost:8080/faveo/public/auth/login,185,0,1
+1795749651173,662,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-32,text,true,,83236,666,5,5,http://localhost:8080/faveo/public/create-ticket,661,0,0
+1795749651728,207,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-35,text,true,,83211,670,4,4,http://localhost:8080/faveo/public/create-ticket,205,0,1
+1795749651770,173,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-38,text,true,,72378,134,3,3,http://localhost:8080/faveo/public/auth/login,172,0,0
+1795749651758,202,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-37,text,true,,83241,674,3,3,http://localhost:8080/faveo/public/create-ticket,200,0,2
+1795749651944,181,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-38,text,true,,83282,668,4,4,http://localhost:8080/faveo/public/create-ticket,178,0,1
+1795749651961,172,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-37,text,true,,72402,134,4,4,http://localhost:8080/faveo/public/auth/login,170,0,1
+1795749651971,179,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-39,text,true,,72283,134,4,4,http://localhost:8080/faveo/public/auth/login,177,0,1
+1795749652127,200,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-38,text,true,,72326,134,5,5,http://localhost:8080/faveo/public/auth/login,199,0,1
+1795749652151,184,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-39,text,true,,83169,666,5,5,http://localhost:8080/faveo/public/create-ticket,181,0,1
+1795749652172,175,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-40,text,true,,72332,134,5,5,http://localhost:8080/faveo/public/auth/login,173,0,0
+1795749651370,1135,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-36,text,true,,72379,134,6,6,http://localhost:8080/faveo/public/auth/login,1133,0,1
+1795749652336,187,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-39,text,true,,72395,134,6,6,http://localhost:8080/faveo/public/auth/login,185,0,1
+1795749652329,204,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-38,text,true,,83363,668,6,6,http://localhost:8080/faveo/public/create-ticket,201,0,1
+1795749652369,184,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-41,text,true,,72385,134,5,5,http://localhost:8080/faveo/public/auth/login,182,0,1
+1795749652348,209,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-40,text,true,,83216,668,5,5,http://localhost:8080/faveo/public/create-ticket,207,0,1
+1795749652525,213,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-39,text,true,,83312,668,6,6,http://localhost:8080/faveo/public/create-ticket,211,0,1
+1795749652555,197,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-41,text,true,,83179,668,5,5,http://localhost:8080/faveo/public/create-ticket,195,0,1
+1795749652570,191,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-42,text,true,,72361,134,5,5,http://localhost:8080/faveo/public/auth/login,188,0,1
+1795749652558,203,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-40,text,true,,72325,134,5,5,http://localhost:8080/faveo/public/auth/login,200,0,1
+1795749652753,177,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-41,text,true,,72363,134,6,6,http://localhost:8080/faveo/public/auth/login,175,0,1
+1795749652762,195,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-40,text,true,,83223,666,6,6,http://localhost:8080/faveo/public/create-ticket,193,0,1
+1795749652770,192,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-43,text,true,,72459,134,5,5,http://localhost:8080/faveo/public/auth/login,190,0,0
+1795749652762,211,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-42,text,true,,83279,668,6,6,http://localhost:8080/faveo/public/create-ticket,209,0,1
+1795749652135,897,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-37,text,true,,83310,676,6,6,http://localhost:8080/faveo/public/create-ticket,896,0,0
+1795749652931,194,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-41,text,true,,83250,668,5,5,http://localhost:8080/faveo/public/create-ticket,192,0,1
+1795749652970,186,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-44,text,true,,72379,134,4,4,http://localhost:8080/faveo/public/auth/login,183,0,0
+1795749652963,201,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-43,text,true,,83228,674,4,4,http://localhost:8080/faveo/public/create-ticket,198,0,1
+1795749652974,190,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-42,text,true,,72391,134,4,4,http://localhost:8080/faveo/public/auth/login,188,0,1
+1795749653165,162,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-43,text,true,,72377,134,5,5,http://localhost:8080/faveo/public/auth/login,160,0,1
+1795749653165,177,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-42,text,true,,83282,668,5,5,http://localhost:8080/faveo/public/create-ticket,176,0,1
+1795749653328,190,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-43,text,true,,83201,668,5,5,http://localhost:8080/faveo/public/create-ticket,188,0,2
+1795749653372,158,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-46,text,true,,72290,134,4,4,http://localhost:8080/faveo/public/auth/login,157,0,1
+1795749653532,196,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-46,text,true,,83267,664,5,5,http://localhost:8080/faveo/public/create-ticket,195,0,0
+1795749653157,582,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-44,text,true,,83251,664,5,5,http://localhost:8080/faveo/public/create-ticket,580,0,1
+1795749653570,173,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-47,text,true,,72304,134,5,5,http://localhost:8080/faveo/public/auth/login,171,0,1
+1795749653730,181,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-46,text,true,,72370,134,6,6,http://localhost:8080/faveo/public/auth/login,179,0,1
+1795749653740,190,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-44,text,true,,72456,134,6,6,http://localhost:8080/faveo/public/auth/login,188,0,1
+1795749653744,224,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-47,text,true,,83190,668,6,6,http://localhost:8080/faveo/public/create-ticket,222,0,1
+1795749653770,202,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-48,text,true,,72359,134,7,7,http://localhost:8080/faveo/public/auth/login,200,0,1
+1795749653912,218,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-46,text,true,,83216,668,7,7,http://localhost:8080/faveo/public/create-ticket,215,0,1
+1795749653932,209,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-44,text,true,,83282,668,6,6,http://localhost:8080/faveo/public/create-ticket,207,0,1
+1795749653969,189,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-47,text,true,,72388,134,5,5,http://localhost:8080/faveo/public/auth/login,187,0,1
+1795749653973,201,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-48,text,true,,83299,670,6,6,http://localhost:8080/faveo/public/create-ticket,200,0,1
+1795749653970,209,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-49,text,true,,72316,134,6,6,http://localhost:8080/faveo/public/auth/login,207,0,1
+1795749653172,1103,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-45,text,true,,72402,134,6,6,http://localhost:8080/faveo/public/auth/login,1101,0,0
+1795749654159,188,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-47,text,true,,83294,670,6,6,http://localhost:8080/faveo/public/create-ticket,186,0,1
+1795749654170,192,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-50,text,true,,72267,134,5,5,http://localhost:8080/faveo/public/auth/login,190,0,1
+1795749654176,202,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-48,text,true,,72391,134,5,5,http://localhost:8080/faveo/public/auth/login,199,0,1
+1795749654363,198,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-50,text,true,,83207,668,5,5,http://localhost:8080/faveo/public/create-ticket,196,0,1
+1795749654379,208,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-48,text,true,,83260,666,5,5,http://localhost:8080/faveo/public/create-ticket,206,0,2
+1795749654563,181,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-50,text,true,,72325,134,4,4,http://localhost:8080/faveo/public/auth/login,179,0,1
+1795749654746,176,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-50,text,true,,83214,672,4,4,http://localhost:8080/faveo/public/create-ticket,174,0,1
+1795749654180,1008,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-49,text,true,,83245,666,3,3,http://localhost:8080/faveo/public/create-ticket,1006,0,1
+1795749654276,991,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-45,text,true,,83279,672,3,3,http://localhost:8080/faveo/public/create-ticket,990,0,2
+1795749655189,155,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-49,text,true,,72390,134,3,3,http://localhost:8080/faveo/public/auth/login,154,0,1
+1795749655345,164,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-49,text,true,,83249,676,3,3,http://localhost:8080/faveo/public/create-ticket,162,0,2
+1795749655269,889,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-45,text,true,,72244,134,2,2,http://localhost:8080/faveo/public/auth/login,887,0,1
+1795749656159,160,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-45,text,true,,83194,668,2,2,http://localhost:8080/faveo/public/create-ticket,158,0,1
+1795749652506,10785,GET Create Ticket,500,Internal Server Error,CP-010 - Usuarios concurrentes 1-36,text,false,Se esperaba HTTP 200,236,672,1,1,http://localhost:8080/faveo/public/create-ticket,10785,0,1
+1795749663293,152,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-36,text,true,,72272,134,1,1,http://localhost:8080/faveo/public/auth/login,150,0,1
+1795749663446,180,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-36,text,true,,83260,666,1,1,http://localhost:8080/faveo/public/create-ticket,179,0,1

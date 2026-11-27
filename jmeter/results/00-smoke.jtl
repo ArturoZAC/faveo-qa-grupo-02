@@ -1,0 +1,3 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795749631816,174,GET Login,200,OK,CP-010 - Usuarios concurrentes 1-1,text,true,,72345,134,1,1,http://localhost:8080/faveo/public/auth/login,171,0,14
+1795749632003,159,GET Create Ticket,200,OK,CP-010 - Usuarios concurrentes 1-1,text,true,,83186,670,1,1,http://localhost:8080/faveo/public/create-ticket,157,0,1

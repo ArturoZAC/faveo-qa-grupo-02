@@ -1,0 +1,24 @@
+# Credenciales y entorno
+.env
+.env.*
+!.env.example
+postman/local.*.json
+
+# Código y datos del sistema bajo prueba (no se versiona Faveo)
+faveo/
+vendor/
+node_modules/
+*.sql
+*.dump
+
+# Logs y temporales
+*.log
+jmeter/logs/
+jmeter/report-*/
+jmeter/*.jtl.tmp
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
