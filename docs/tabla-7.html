@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tabla 7 - CP-010</title>
+<style>
+  body { font-family: Calibri, Arial, sans-serif; font-size: 10pt; color: #000; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #7f7f7f; padding: 4px 6px; text-align: center; }
+  th { background: #dbe5f1; font-weight: bold; }
+  td:first-child, th:first-child { text-align: left; }
+</style>
+</head>
+<body>
+<table>
+  <tr>
+    <th>Escenario de Carga</th>
+    <th>Usuarios Virtuales</th>
+    <th>Ramp-Up</th>
+    <th>Muestras</th>
+    <th>Tiempo Medio (ms)</th>
+    <th>P95 (ms)</th>
+    <th>Throughput (req/s)</th>
+    <th>Error (%)</th>
+  </tr>
+  <tr>
+    <td>Escenario 1: Carga Base</td>
+    <td>25</td>
+    <td>5 s</td>
+    <td>100</td>
+    <td>230.06</td>
+    <td>234.00</td>
+    <td>16.85</td>
+    <td>0.00</td>
+  </tr>
+  <tr>
+    <td>Escenario 2: Carga Media</td>
+    <td>50</td>
+    <td>10 s</td>
+    <td>200</td>
+    <td>321.83</td>
+    <td>1007.15</td>
+    <td>10.41</td>
+    <td>0.50</td>
+  </tr>
+  <tr>
+    <td>Escenario 3: Carga Alta</td>
+    <td>100</td>
+    <td>10 s</td>
+    <td>400</td>
+    <td>1247.90</td>
+    <td>7260.05</td>
+    <td>19.16</td>
+    <td>1.75</td>
+  </tr>
+  <tr>
+    <td>Escenario 4: Estrés Pico</td>
+    <td>200</td>
+    <td>15 s</td>
+    <td>800</td>
+    <td>3448.21</td>
+    <td>17569.30</td>
+    <td>15.81</td>
+    <td>1.38</td>
+  </tr>
+</table>
+</body>
+</html>

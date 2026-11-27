@@ -8,10 +8,10 @@ Rutas verificadas con petición real: ambas responden HTTP 200.
 
 | Escenario de carga | Usuarios virtuales | Ramp-up | Muestras | Tiempo medio (ms) | P95 (ms) | Throughput (req/s) | Error (%) |
 |---|---|---|---|---|---|---|---|
-| Escenario 1: Carga Base | 25 | 5 s | 100 | 230 | 234 | 16.7 | 0.00 |
-| Escenario 2: Carga Media | 50 | 10 s | 200 | 322 | 991 | 10.4 | 0.50 |
-| Escenario 3: Carga Alta | 100 | 10 s | 400 | 1248 | 7242 | 19.1 | 1.75 |
-| Escenario 4: Estrés Pico | 200 | 15 s | 800 | 3448 | 17423 | 15.8 | 1.38 |
+| Escenario 1: Carga Base | 25 | 5 s | 100 | 230.06 | 234.00 | 16.85 | 0.00 |
+| Escenario 2: Carga Media | 50 | 10 s | 200 | 321.83 | 1007.15 | 10.41 | 0.50 |
+| Escenario 3: Carga Alta | 100 | 10 s | 400 | 1247.90 | 7260.05 | 19.16 | 1.75 |
+| Escenario 4: Estrés Pico | 200 | 15 s | 800 | 3448.21 | 17569.30 | 15.81 | 1.38 |
 
 Fuente: `jmeter/results/0X-*.jtl` y `jmeter/results/html-0X-*/index.html`. Prueba previa de 1 usuario: 2 muestras, 0 % de error, HTTP 200 (`00-smoke.jtl`).
 

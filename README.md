@@ -90,12 +90,12 @@ Ejecución real del 26/11/2026 sobre `http://localhost:8080/faveo/public`, 2 ite
 
 | Escenario | Usuarios | Ramp-up | Muestras | Tiempo medio (ms) | P95 (ms) | Throughput (req/s) | Error (%) |
 |---|---|---|---|---|---|---|---|
-| 01 Carga Base | 25 | 5 s | 100 | 230 | 234 | 16.7 | 0.00 |
-| 02 Carga Media | 50 | 10 s | 200 | 322 | 991 | 10.4 | 0.50 |
-| 03 Carga Alta | 100 | 10 s | 400 | 1248 | 7242 | 19.1 | 1.75 |
-| 04 Estrés Pico | 200 | 15 s | 800 | 3448 | 17423 | 15.8 | 1.38 |
+| 01 Carga Base | 25 | 5 s | 100 | 230.06 | 234.00 | 16.85 | 0.00 |
+| 02 Carga Media | 50 | 10 s | 200 | 321.83 | 1007.15 | 10.41 | 0.50 |
+| 03 Carga Alta | 100 | 10 s | 400 | 1247.90 | 7260.05 | 19.16 | 1.75 |
+| 04 Estrés Pico | 200 | 15 s | 800 | 3448.21 | 17569.30 | 15.81 | 1.38 |
 
-**CP-010 (criterio evaluado solo con 100 usuarios):** tiempo medio 1248 ms ✓ (< 2000), error 1.75 % ✓ (< 2 %), throughput 19.1 req/s ✗ (< 25). **Resultado: no cumple por throughput.**
+**CP-010 (criterio evaluado solo con 100 usuarios):** tiempo medio 1247.90 ms ✓ (< 2000), error 1.75 % ✓ (< 2 %), throughput 19.16 req/s ✗ (< 25). **Resultado: no cumple por throughput.**
 
 CP-008 con Newman: **5 de 6 aserciones aprobadas**. Falla la aserción 4 porque el ticket no expone `subject`, `priority` ni `department` (devuelve `priority_id` y `dept_id`). La paginación sí existe: `total` y `current_page` están en la raíz de la respuesta.
 
